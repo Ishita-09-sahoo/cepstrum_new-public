@@ -1,0 +1,71 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+/* Body */
+body {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: "TWK Lausanne", monospace;
+  overflow: hidden;
+}
+
+/* Main container */
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  padding: 2em;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+
+  overflow: hidden;
+}
+
+/* Subtitle / paragraph */
+.anime-text {
+  font-size: 21.5px;
+  font-weight: 400;
+  line-height: 1.45; /* safer for motion */
+  text-align: center;
+
+  letter-spacing: 0;
+  word-spacing: normal;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Main heading */
+.anime-header {
+  font-size: 10vw;
+  font-weight: 400;
+  text-align: center;
+  line-height: 1;
+
+  letter-spacing: 0; /* IMPORTANT */
+}
+
+/* Letters (used everywhere now) */
+.letter {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* Keeps words visually intact when idle */
+.anime-text .letter,
+.anime-header .letter {
+  margin-right: -0.03em;
+}
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
